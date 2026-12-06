@@ -200,24 +200,24 @@ export const projects = [
     id: 'xaurixfx',
     name: 'XaurixFX',
     type: {
-      es: 'PLATAFORMA / SEGUIMIENTO DE INVERSIONES',
-      en: 'PLATFORM / INVESTMENT TRACKING',
+      es: 'PLATAFORMA / MERCADOS Y EDUCACIÓN',
+      en: 'PLATFORM / MARKETS AND EDUCATION',
     },
     url: 'https://xaurixfx.com/',
     preview: 'wordmark',
     tech: ['React', 'TypeScript', 'Fastify', 'PostgreSQL'],
     practices: ['Integration Testing', 'Database Migrations'],
     summary: {
-      es: 'Panel de inversiones con una demo interactiva y recursos educativos.',
-      en: 'Investment dashboard with an interactive demo and educational resources.',
+      es: 'Panel de mercados, noticias en español y academia de trading.',
+      en: 'Market dashboard, Spanish-language news, and a trading academy.',
     },
     need: {
-      es: 'Centralizar la consulta de movimientos e historial en una interfaz adaptable a móvil.',
-      en: 'Make account activity and history available in a single, mobile-friendly interface.',
+      es: 'Reunir información de mercados, noticias de fuentes oficiales y formación en una sola plataforma.',
+      en: 'Bring market information, news from official sources, and educational materials together on one platform.',
     },
     contribution: {
-      es: 'Desarrollo en equipo del panel, la gestión de cuentas, los filtros de movimientos y la exportación a CSV.',
-      en: 'Contributed to the dashboard, account management, activity filters, and CSV exports as part of the team.',
+      es: 'Desarrollo en equipo de la plataforma web y las interfaces para explorar mercados, consultar noticias y acceder a la academia.',
+      en: 'Contributed to the web platform and its interfaces for exploring markets, reading news, and accessing the academy.',
     },
   },
   {
