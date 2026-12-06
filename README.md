@@ -1,6 +1,6 @@
 # Wilder Mancera
 
-Bilingual full stack portfolio. Spanish/English, procedural Three.js workstation, eight-object technology gallery, five-role experience timeline and globe, three expandable project contributions, contact intents and clipboard feedback. Original black/navy/cyan design. React + TypeScript + Vite (Sites/Vinext scaffold), GSAP and Three.js. Fonts are bundled locally.
+Bilingual full stack portfolio. Spanish/English, procedural Three.js workstation, eight-object technology gallery, five-role experience timeline and globe, four expandable project contributions, contact intents and clipboard feedback. Original black/navy/cyan design. React + TypeScript + Vite (Sites/Vinext scaffold), GSAP and Three.js. Fonts are bundled locally.
 
 ## Development
 
@@ -12,7 +12,7 @@ Import this repository with its root directory unchanged. The committed `vercel.
 
 ## Content
 
-Edit `lib/content.ts` for bilingual copy and projects. Contact URLs are in `components/portfolio.tsx`; email intent encoding is in `lib/portfolio-state.ts`. Career dates and metrics in lib/experience.ts were supplied by Wilder. No years of experience or sole-authorship claims were invented. BM Cargo is explicitly a contribution to an existing project. Project cards use real screenshots of the public websites, stored in public/projects. These snapshots are updated manually when the websites change.
+Edit `lib/content.ts` for bilingual copy and projects. Contact URLs are in `components/portfolio.tsx`; email intent encoding is in `lib/portfolio-state.ts`. Career dates and metrics in lib/experience.ts were supplied by Wilder. No years of experience or sole-authorship claims were invented. BM Cargo is explicitly a contribution to an existing project. Website cards use screenshots stored in public/projects. The XaurixFX card links to its public repository.
 
 ## Verification and limits
 

@@ -15,10 +15,11 @@ export const copy = {
     workTitle: 'Ideas que ya',
     workTitle2: 'están funcionando.',
     workIntro:
-      'Desarrollo de productos, presencia digital y mejora de plataformas existentes. Tres contextos, una misma atención al detalle.',
+      'Desarrollo de productos, presencia digital y mejora de plataformas existentes.',
     details: 'Mi contribución',
     hide: 'Cerrar detalles',
     visit: 'Visitar sitio',
+    repository: 'Ver repositorio',
     challenge: 'La necesidad',
     contribution: 'Mi aporte',
     stackLabel: '02 / DEL CONCEPTO AL SISTEMA',
@@ -103,10 +104,11 @@ export const copy = {
     workTitle: 'Ideas already',
     workTitle2: 'out in the world.',
     workIntro:
-      'Product development, digital presence, and improvements to existing platforms. Three contexts, the same attention to detail.',
+      'Product development, digital presence, and improvements to existing platforms.',
     details: 'My contribution',
     hide: 'Close details',
     visit: 'Visit website',
+    repository: 'View repository',
     challenge: 'The need',
     contribution: 'My contribution',
     stackLabel: '02 / FROM CONCEPT TO SYSTEM',
@@ -194,6 +196,30 @@ export const projects = [
     contribution: {
       es: 'Desarrollo de funcionalidades de seguimiento e interfaces para consultar información de cuentas, junto con automatización de pruebas, CI/CD y trabajo de DevOps.',
       en: 'Development of tracking features and interfaces for account information, alongside test automation, CI/CD, and DevOps work.',
+    },
+  },
+  {
+    id: 'xaurixfx',
+    name: 'XaurixFX',
+    type: {
+      es: 'PLATAFORMA / SEGUIMIENTO DE INVERSIONES',
+      en: 'PLATFORM / INVESTMENT TRACKING',
+    },
+    url: 'https://github.com/YeinsM/XaurixFX',
+    linkKind: 'repository',
+    tech: ['React', 'TypeScript', 'Fastify', 'PostgreSQL'],
+    practices: ['Integration Testing', 'Database Migrations'],
+    summary: {
+      es: 'Panel de inversiones con una demo interactiva y recursos educativos.',
+      en: 'Investment dashboard with an interactive demo and educational resources.',
+    },
+    need: {
+      es: 'Centralizar la consulta de movimientos e historial en una interfaz adaptable a móvil.',
+      en: 'Make account activity and history available in a single, mobile-friendly interface.',
+    },
+    contribution: {
+      es: 'Desarrollo en equipo del panel, la gestión de cuentas, los filtros de movimientos y la exportación a CSV.',
+      en: 'Contributed to the dashboard, account management, activity filters, and CSV exports as part of the team.',
     },
   },
   {

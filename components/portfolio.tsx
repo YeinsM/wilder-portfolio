@@ -53,31 +53,44 @@ function subscribeLocale(listener: () => void) {
 }
 const serverLocale = (): Locale => 'es';
 
-function ProjectVisual({ id, locale }: { id: string; locale: Locale }) {
-  const project = projects.find((item) => item.id === id)!;
+type Project = (typeof projects)[number];
+
+function projectLinkLabel(project: Project, locale: Locale) {
+  return project.linkKind === 'repository'
+    ? copy[locale].repository
+    : copy[locale].visit;
+}
+
+function ProjectVisual({ project, locale }: { project: Project; locale: Locale }) {
   return (
     <a
       className="project-visual website-preview"
       href={project.url}
       target="_blank"
       rel="noreferrer"
-      aria-label={`${locale === 'es' ? 'Visitar sitio' : 'Visit website'}: ${project.name}`}
+      aria-label={`${projectLinkLabel(project, locale)}: ${project.name}`}
     >
       <div className="preview-top" aria-hidden="true">
         <span className="preview-dots">● ● ●</span>
         <span>{new URL(project.url).hostname.replace(/^www\./, '')}</span>
         <ArrowUpRight size={14} />
       </div>
-      <Image
-        unoptimized
-        className="website-thumbnail"
-        src={`/projects/${id}.png`}
-        alt={`${locale === 'es' ? 'Captura de la página de' : 'Website screenshot of'} ${project.name}`}
-        loading="lazy"
-        decoding="async"
-        width={1280}
-        height={800}
-      />
+      {project.linkKind === 'repository' ? (
+        <div className="repository-preview" aria-hidden="true">
+          <span>{project.name}</span>
+        </div>
+      ) : (
+        <Image
+          unoptimized
+          className="website-thumbnail"
+          src={`/projects/${project.id}.png`}
+          alt={`${locale === 'es' ? 'Captura de la página de' : 'Website screenshot of'} ${project.name}`}
+          loading="lazy"
+          decoding="async"
+          width={1280}
+          height={800}
+        />
+      )}
     </a>
   );
 }
@@ -461,7 +474,7 @@ export default function Portfolio() {
                   onPointerMove={tiltCard}
                   onPointerLeave={resetTilt}
                 >
-                  <ProjectVisual id={project.id} locale={locale} />
+                  <ProjectVisual project={project} locale={locale} />
                 </div>
                 <div className="project-info">
                   <div className="project-meta">
@@ -497,9 +510,9 @@ export default function Portfolio() {
                       href={project.url}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={`${c.visit}: ${project.name}`}
+                      aria-label={`${projectLinkLabel(project, locale)}: ${project.name}`}
                     >
-                      {c.visit}
+                      {projectLinkLabel(project, locale)}
                       <ArrowUpRight size={17} />
                     </a>
                   </div>
