@@ -4,7 +4,7 @@ import { appendFile } from 'node:fs/promises';
 import { updateThumbnail } from './update.mjs';
 
 const targets = [
-  { id: 'xaurixfx', url: 'https://xaurixfx.com/', expected: /Entiende los mercados\. Aprende con criterio\./i },
+  { id: 'xaurixfx', url: 'https://xaurixfx.com/', readySelector: '#tm-title' },
   { id: 'delta', url: 'https://deltaforex.org/', expected: /Trading Profesional/i },
   { id: 'techbrains', url: 'https://www.techbrains.com.do/', expected: /Welcome to TechBrains|Bienvenido.*TechBrains/i },
   { id: 'cargo', url: 'https://inscripciontorneo.bmcargo.com/', expected: /Seleccione su opción|Select your option/i },
@@ -19,7 +19,11 @@ try {
       const updated = await updateThumbnail(fileURLToPath(new URL(`../../public/projects/${target.id}.png`, import.meta.url)), async () => {
         const response = await page.goto(target.url, { waitUntil: 'load', timeout: 60000 });
         if (!response?.ok()) throw new Error(`HTTP ${response?.status() ?? 'unavailable'}`);
-        await page.getByText(target.expected).first().waitFor({ state: 'visible', timeout: 20000 });
+        // XaurixFX has a stable hero ID even when the headline copy changes.
+        const ready = target.readySelector
+          ? page.locator(target.readySelector)
+          : page.getByText(target.expected).first();
+        await ready.waitFor({ state: 'visible', timeout: 20000 });
         await page.evaluate(async () => {
           await Promise.race([Promise.all([document.fonts.ready, ...Array.from(document.images).filter(image => {
             const rect = image.getBoundingClientRect();
