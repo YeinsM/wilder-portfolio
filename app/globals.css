@@ -1400,15 +1400,6 @@ h3 {
   background: #080e19;
   transition: filter 0.25s;
 }
-.project-wordmark {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 16 / 10;
-  background: radial-gradient(ellipse at 50% 100%, #332914, #101114 70%);
-  color: #f4ca72;
-  font-size: clamp(1.75rem, 5vw, 4.5rem);
-  font-weight: 700;
-}
 .website-preview:hover .website-thumbnail {
   filter: brightness(1.08);
 }

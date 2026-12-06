@@ -69,22 +69,16 @@ function ProjectVisual({ project, locale }: { project: Project; locale: Locale }
         <span>{new URL(project.url).hostname.replace(/^www\./, '')}</span>
         <ArrowUpRight size={14} />
       </div>
-      {project.preview === 'wordmark' ? (
-        <div className="project-wordmark" aria-hidden="true">
-          <span>{project.name}</span>
-        </div>
-      ) : (
-        <Image
-          unoptimized
-          className="website-thumbnail"
-          src={`/projects/${project.id}.png`}
-          alt={`${locale === 'es' ? 'Captura de la página de' : 'Website screenshot of'} ${project.name}`}
-          loading="lazy"
-          decoding="async"
-          width={1280}
-          height={800}
-        />
-      )}
+      <Image
+        unoptimized
+        className="website-thumbnail"
+        src={`/projects/${project.id}.png`}
+        alt={`${locale === 'es' ? 'Captura de la página de' : 'Website screenshot of'} ${project.name}`}
+        loading="lazy"
+        decoding="async"
+        width={1280}
+        height={800}
+      />
     </a>
   );
 }
