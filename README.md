@@ -12,7 +12,7 @@ Import this repository with its root directory unchanged. The committed `vercel.
 
 ## Content
 
-Edit `lib/content.ts` for bilingual copy and projects. Contact URLs are in `components/portfolio.tsx`; email intent encoding is in `lib/portfolio-state.ts`. Career dates and metrics in lib/experience.ts were supplied by Wilder. No years of experience or sole-authorship claims were invented. BM Cargo is explicitly a contribution to an existing project. Website cards use screenshots stored in public/projects. The XaurixFX card links to its public repository.
+Edit `lib/content.ts` for bilingual copy and projects. Contact URLs are in `components/portfolio.tsx`; email intent encoding is in `lib/portfolio-state.ts`. Career dates and metrics in lib/experience.ts were supplied by Wilder. No years of experience or sole-authorship claims were invented. BM Cargo is explicitly a contribution to an existing project. Project screenshots are stored in public/projects. The XaurixFX card uses a wordmark and links to the project's website.
 
 ## Verification and limits
 
@@ -25,7 +25,7 @@ Edit `lib/content.ts` for bilingual copy and projects. Contact URLs are in `comp
 
 ## Sources
 
-Profile, contributions, stack and contacts were supplied and approved by Wilder Mancera. Public project links: https://deltaforex.org/, https://www.techbrains.com.do/, https://inscripciontorneo.bmcargo.com/. GitHub link: https://github.com/YeinsM/YeinsM. Original visual reference informed the initial discussion; this design uses its own composition and interaction concept.
+Profile, contributions, stack and contacts were supplied and approved by Wilder Mancera. Public project links: https://deltaforex.org/, https://www.techbrains.com.do/, https://inscripciontorneo.bmcargo.com/, https://xaurixfx.com/. GitHub link: https://github.com/YeinsM/YeinsM. Original visual reference informed the initial discussion; this design uses its own composition and interaction concept.
 
 ## Automatic project thumbnails
 

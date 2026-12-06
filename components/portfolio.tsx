@@ -55,12 +55,6 @@ const serverLocale = (): Locale => 'es';
 
 type Project = (typeof projects)[number];
 
-function projectLinkLabel(project: Project, locale: Locale) {
-  return project.linkKind === 'repository'
-    ? copy[locale].repository
-    : copy[locale].visit;
-}
-
 function ProjectVisual({ project, locale }: { project: Project; locale: Locale }) {
   return (
     <a
@@ -68,15 +62,15 @@ function ProjectVisual({ project, locale }: { project: Project; locale: Locale }
       href={project.url}
       target="_blank"
       rel="noreferrer"
-      aria-label={`${projectLinkLabel(project, locale)}: ${project.name}`}
+      aria-label={`${copy[locale].visit}: ${project.name}`}
     >
       <div className="preview-top" aria-hidden="true">
         <span className="preview-dots">● ● ●</span>
         <span>{new URL(project.url).hostname.replace(/^www\./, '')}</span>
         <ArrowUpRight size={14} />
       </div>
-      {project.linkKind === 'repository' ? (
-        <div className="repository-preview" aria-hidden="true">
+      {project.preview === 'wordmark' ? (
+        <div className="project-wordmark" aria-hidden="true">
           <span>{project.name}</span>
         </div>
       ) : (
@@ -510,9 +504,9 @@ export default function Portfolio() {
                       href={project.url}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={`${projectLinkLabel(project, locale)}: ${project.name}`}
+                      aria-label={`${copy[locale].visit}: ${project.name}`}
                     >
-                      {projectLinkLabel(project, locale)}
+                      {copy[locale].visit}
                       <ArrowUpRight size={17} />
                     </a>
                   </div>

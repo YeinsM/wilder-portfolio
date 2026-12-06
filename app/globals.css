@@ -1400,7 +1400,7 @@ h3 {
   background: #080e19;
   transition: filter 0.25s;
 }
-.repository-preview {
+.project-wordmark {
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 10;
