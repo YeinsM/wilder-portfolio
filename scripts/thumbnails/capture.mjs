@@ -4,6 +4,7 @@ import { appendFile } from 'node:fs/promises';
 import { updateThumbnail } from './update.mjs';
 
 const targets = [
+  { id: 'xaurixfx', url: 'https://xaurixfx.com/', expected: /Entiende los mercados\. Aprende con criterio\./i },
   { id: 'delta', url: 'https://deltaforex.org/', expected: /Trading Profesional/i },
   { id: 'techbrains', url: 'https://www.techbrains.com.do/', expected: /Welcome to TechBrains|Bienvenido.*TechBrains/i },
   { id: 'cargo', url: 'https://inscripciontorneo.bmcargo.com/', expected: /Seleccione su opción|Select your option/i },
