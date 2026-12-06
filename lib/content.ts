@@ -204,7 +204,6 @@ export const projects = [
       en: 'PLATFORM / MARKETS AND EDUCATION',
     },
     url: 'https://xaurixfx.com/',
-    preview: 'wordmark',
     tech: ['React', 'TypeScript', 'Fastify', 'PostgreSQL'],
     practices: ['Integration Testing', 'Database Migrations'],
     summary: {
